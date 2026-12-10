@@ -1,4 +1,8 @@
-# Awesome-Cloud-Identity-Directory-Services
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Identity and Directory Services Banner - Enterprise SSO, CIAM, LDAP, SCIM, MFA, and Open-Source IdPs" width="100%" />
+</p>
+
+# 🚀 Awesome Cloud Identity & Directory Services
 
 ## Top Cloud Identity & Directory Services Tools Ecosystem
 
@@ -114,7 +118,9 @@ This repository tracks the modern Cloud Identity and Directory Services stack ac
 
 
 
-> The global Identity and Access Management (IAM) and Cloud Directory Services market exceeds **$23 billion+** in 2026 and is projected to surpass **$52 billion by 2033** (**12.5%+ CAGR**), driven by passwordless passkey adoption, B2B SaaS enterprise readiness (SAML/SCIM), and AI agent identity governance. Hyperscale cloud directories (**Microsoft Entra ID**, **Google Cloud Identity**, **Oracle Identity Domains**) and identity leaders (**Okta / Auth0**, **Cisco Duo**, **Ping Identity**, **JumpCloud**, **Clerk**, **WorkOS**) dominate commercial deployments, while open-source platforms (**Keycloak**, **Authentik**, **ZITADEL**, **Ory Kratos**, **OpenFGA**, **LLDAP**) empower engineering teams to self-host sovereign identity infrastructure.
+> The global **Identity and Access Management (IAM)** and **Cloud Directory Services** market exceeds **$23 billion+** in 2026 and is projected to surpass **$52 billion by 2033** (**12.5%+ CAGR**), driven by passwordless passkey adoption, B2B SaaS enterprise readiness (SAML/SCIM), and AI agent identity governance.
+>
+> **Market Structure:** The sector is **moderately concentrated** at the enterprise workforce tier—dominated by hyperscale cloud directories (**Microsoft Entra ID**, **Google Cloud Identity**, **Oracle Identity Domains**) and independent leaders (**Okta / Auth0**, **Cisco Duo**, **Ping Identity**)—while remaining **moderately fragmented** across developer-first CIAM (**Clerk**, **WorkOS**, **Descope**), specialized adaptive MFA, and self-hosted open-source identity infrastructure (**Keycloak**, **Authelia**, **Authentik**, **ZITADEL**, **Ory Kratos**, **OpenFGA**, **LLDAP**).
 
 
 
@@ -149,3 +155,46 @@ Below is a detailed comparison of commercial Cloud Identity Providers (IdPs), Cl
 | **[Ping Identity](https://pingidentity.com)** | **$2.8B Acquisition Scale** (Thoma Bravo private equity; merged with ForgeRock) | 🔴 Enterprise hybrid & cloud identity platform (PingOne) specializing in high-scale CIAM, fraud detection, and decentralized identity. | OIDC, OAuth 2.0, SAML 2.0, SCIM, LDAP, PingDirectory, Verifiable Credentials | **$3/user/month** (Workforce Essential; CIAM metered per MAU; Enterprise custom-quoted) | **No permanent free tier**; **30-day free trial** of PingOne Cloud Platform |
 
 | **[JumpCloud](https://jumpcloud.com)** | **$2.56B Valuation** ($400M+ raised, Series F unicorn) | 🟩 Open Directory Platform unifying cloud LDAP/RADIUS, SSO, MFA, and cross-OS Device Management (Mac, Windows, Linux) in one console. | Cloud LDAP, Cloud RADIUS, SAML 2.0, OIDC, SCIM, MDM, SSH key & local OS account sync | **$9/user/month** (SSO/Directory; **$13/user/mo** Core Directory; **$19/user/mo** Platform) | **Permanent Free Tier**: Free forever for up to **10 users and 10 devices** with full directory & SSO |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Self-hosted, sovereign **Identity Providers (IdPs)**, **LDAP directories**, **Identity-Aware Proxies (IAP)**, and **Fine-Grained Authorization (ReBAC / Zanzibar)** engines.
+
+### 🌟 Top Open-Source Repositories (Ranked by Stars)
+
+1. **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers) — 🛡️ CNCF-backed enterprise OpenID Connect (OIDC), OAuth 2.0, and SAML 2.0 Identity and Access Management server with LDAP/AD federation and fine-grained authorization.
+2. **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers) — 🔐 Lightweight, high-performance authentication and authorization server providing 2FA/MFA (WebAuthn, TOTP, Duo) and OIDC SSO for reverse proxies (Nginx, Traefik, Caddy).
+3. **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers) — 🧩 Flexible, modern open-source Identity Provider featuring visual authentication flows, SAML/OIDC/LDAP/SCIM support, and outposts for proxy authentication.
+4. **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers) — ⚡ Cloud-native, headless user management and authentication system written in Go, supporting Passkeys/WebAuthn, OIDC, social logins, and customizable flows.
+5. **[Casdoor](https://github.com/casbin/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casbin/casdoor?style=social&color=white)](https://github.com/casbin/casdoor/stargazers) — 🌐 UI-first centralized authentication & SSO platform powered by Casbin, supporting OAuth 2.0, OIDC, SAML, CAS, LDAP, and WebAuthn.
+6. **[OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)** [![GitHub stars](https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white)](https://github.com/oauth2-proxy/oauth2-proxy/stargazers) — 🔀 Reverse proxy and static file server that provides authentication using OIDC/OAuth2 providers (Google, GitHub, Keycloak, Entra ID) to validate accounts.
+7. **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers) — 🚀 Developer-friendly Auth0 alternative offering OIDC, OAuth 2.1, SAML, multi-tenancy, RBAC, and ready-to-use sign-in experiences.
+8. **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers) — 🏗️ Cloud-native, multi-tenant Identity & Access Management platform with built-in audit trails, Passkeys, OIDC, SAML 2.0, and gRPC/REST APIs.
+9. **[SpiceDB](https://github.com/authzed/spicedb)** [![GitHub stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers) — 🔗 Open-source, Google Zanzibar-inspired database system for storing and querying fine-grained, relationship-based access control (ReBAC) permissions.
+10. **[LLDAP](https://github.com/lldap/lldap)** [![GitHub stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers) — 📁 Light LDAP implementation for self-hosted authentication—easy to configure, low resource footprint, and ideal for homelabs and small teams.
+11. **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers) — 🛡️ Context-aware, zero-trust Identity-Aware Proxy (IAP) that secures access to internal applications and services without a VPN.
+12. **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers) — 🎯 High-performance, flexible CNCF authorization/permission engine built for developers and inspired by Google Zanzibar (created by Auth0/Okta).
+13. **[OpenLDAP](https://github.com/openldap/openldap)** [![GitHub stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers) — 🗂️ The foundational, battle-tested open-source implementation of the Lightweight Directory Access Protocol (LDAPv3).
+14. **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers) — 🐧 Integrated Identity and Authentication solution for Linux/UNIX networked environments combining 389 Directory Server, MIT Kerberos, NTP, and DNS.
+15. **[389 Directory Server](https://github.com/389ds/389ds-base)** [![GitHub stars](https://img.shields.io/github/stars/389ds/389ds-base?style=social&color=white)](https://github.com/389ds/389ds-base/stargazers) — 🏢 Enterprise-class, open-source LDAPv3 directory server designed for high-performance, multi-supplier replication, and large-scale deployments.
+
+---
+
+## 💖 Support
+
+If you find this directory helpful for evaluating **Cloud Identity**, **Enterprise SSO**, **CIAM**, or **Open-Source IdPs**, please consider giving the repository a ⭐ **Star**!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new Cloud Identity platforms, update pricing/free-tier details, or include emerging open-source IAM/ReBAC projects.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free-tier limits, and company valuations/market caps are based on publicly available information and may change over time. Always verify current terms directly with the respective vendor.
